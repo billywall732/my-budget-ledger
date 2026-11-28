@@ -765,7 +765,7 @@ function normalize(d){
   if(!Array.isArray(d.incomeTypes) || !d.incomeTypes.length) d.incomeTypes = DEFAULT_INCOME_TYPES.slice();
   d.categories.forEach(function(c){ c.id = String(c.id); c.name = String(c.name || ""); c.limit = Number(c.limit) || 0; if(!Array.isArray(c.subs)) c.subs = []; if(c.period !== "yearly") c.period = "monthly"; if(c.kind !== "savings") c.kind = "spend"; });
   d.accounts.forEach(function(a){ a.id = String(a.id); a.name = String(a.name || ""); a.last4 = String(a.last4 || ""); a.type = String(a.type || "Credit card"); });
-  d.recurring.forEach(function(r){ r.id = String(r.id); r.amount = Number(r.amount) || 0; if(r.kind !== "income") r.kind = "expense"; r.freq = freqById(r.freq).id; });
+  d.recurring.forEach(function(r){ r.id = String(r.id); r.amount = Number(r.amount) || 0; if(r.kind !== "income") r.kind = "expense"; r.freq = freqById(r.freq).id; if(r.salary && (typeof r.salary !== "object" || !Array.isArray(r.salary.deductions))) delete r.salary; });
   d.tx.forEach(function(t){ t.id = String(t.id); t.amount = Number(t.amount) || 0; t.date = String(t.date || ""); if(t.kind !== "income") t.kind = "expense"; });
   d.goals.forEach(function(g){ g.id = String(g.id); g.target = Number(g.target) || 0; g.saved = Number(g.saved) || 0; });
   d.schemaVersion = 2;
@@ -1419,7 +1419,7 @@ function submitGoal(){
 
 /* ================= saving ================= */
 function commit(msg){
-  if(msg) toast(msg + (S.demo ? ". Demo only, not saved." : ""));
+  if(msg) toast(msg + (S.demo ? ". Demo only, not saved." : !cloud.connected ? ". Not saved." : ""));
   schedulePersist();
   render();
 }
@@ -1439,10 +1439,14 @@ function startSignIn(chooseAccount){
 }
 
 function loadFromCloud(){
+  // A different account may have signed in (here or in another app on the site): drop everything tied to the last one, so no pending save can land in the new account's row
+  if(persistTimer){ clearTimeout(persistTimer); persistTimer = null; }
+  cloud.connected = false; cloud.hasRow = false; cloud.version = null; cloud.conflict = false; cloud.pending = false;
+  var forUser = cloud.user;
   S.loading = true; render();
   Promise.resolve(ledgerTable().select("data, version").eq("user_id", cloud.user.id).maybeSingle()).then(function(res){
     if(res.error) throw res.error;
-    cloud.conflict = false;
+    if(cloud.user !== forUser) return; // signed in as someone else while this was loading
     var migrated = false;
     if(res.data){
       cloud.hasRow = true;
@@ -1450,7 +1454,14 @@ function loadFromCloud(){
       var data = res.data.data;
       if(!data || typeof data !== "object"){ D = starter(); }
       else if(data.schemaVersion === 2){ D = normalize(data); }
-      else { D = normalize(migrateV1toV2(data, iso(TODAY))); migrated = true; }
+      else if(data.schemaVersion == null){ D = normalize(migrateV1toV2(data, iso(TODAY))); migrated = true; }
+      else {
+        // Saved by a newer version of the app: never convert or overwrite it from here
+        S.loading = false; cloud.conflict = true;
+        showBanner("Your budget was saved by a newer version of this app. Reload to get it.", { warn:true, action:"reload", label:"Reload" });
+        D = starter(); S.demo = false; render();
+        return;
+      }
     } else {
       // First sign-in: nothing saved yet. The row is created on the first save.
       cloud.hasRow = false;
@@ -1469,6 +1480,7 @@ function loadFromCloud(){
     } else if(logged) schedulePersist();
   }).catch(function(err){
     console.error("Load failed", err);
+    if(cloud.user !== forUser) return;
     cloud.connected = false;
     S.loading = false;
     D = starter(); S.demo = false;
@@ -1526,7 +1538,9 @@ function schedulePersist(){
 function deleteCloudLedger(){
   if(!cloud.connected || !cloud.user) return;
   if(persistTimer){ clearTimeout(persistTimer); persistTimer = null; }
-  Promise.resolve(ledgerTable().delete().eq("user_id", cloud.user.id)).then(function(res){
+  cloud.pending = false;
+  // Let a save already on its way finish first, so it can't recreate the row after the delete
+  Promise.resolve(cloud.saving).then(function(){ return ledgerTable().delete().eq("user_id", cloud.user.id); }).then(function(res){
     if(res.error) throw res.error;
     cloud.hasRow = false; cloud.version = null;
     clearLocalCopy();
@@ -1564,7 +1578,7 @@ function initOfflineSupport(){
   req.onerror = function(){};
 }
 function saveToIndexedDB(){
-  if(!budgetDB || S.demo) return;
+  if(!budgetDB || S.demo || !cloud.connected) return;
   try{ budgetDB.transaction(["data"], "readwrite").objectStore("data").put({ id:"budgetData", data:D, timestamp:Date.now() }); }catch(e){}
 }
 function clearLocalCopy(){
@@ -1636,7 +1650,8 @@ function loadSheetJs(){
   if(sheetJsPromise) return sheetJsPromise;
   sheetJsPromise = new Promise(function(resolve, reject){
     var s = document.createElement("script");
-    s.src = SHEETJS_URL; s.async = true;
+    s.src = SHEETJS_URL; s.async = true; s.crossOrigin = "anonymous";
+    s.integrity = "sha512-r22gChDnGvBylk90+2e/ycr3RVrDi8DIOkIGNhJlKfuyQM4tIRAI062MaV8sfjQKYVGjOBaZBOA87z+IhZE9DA=="; // refuse a tampered CDN file
     s.onload = function(){ window.XLSX ? resolve(window.XLSX) : reject(new Error("The spreadsheet library didn't start.")); };
     s.onerror = function(){ sheetJsPromise = null; reject(new Error("Couldn't load the spreadsheet library. Check your connection.")); };
     document.head.appendChild(s);
@@ -1825,9 +1840,10 @@ function readRestore(file){
   reader.onload = function(){
     var data = null;
     try{ data = JSON.parse(String(reader.result || "")); }catch(e){}
-    if(!data || typeof data !== "object" || Array.isArray(data) || !(data.schemaVersion === 2 || data.expenses || data.budgets)) return toast("That doesn't look like a Budget Ledger backup.");
+    if(!data || typeof data !== "object" || Array.isArray(data) || !(data.schemaVersion === 2 || (data.schemaVersion == null && (data.expenses || data.budgets)))) return toast(data && data.schemaVersion > 2 ? "That backup is from a newer version of this app. Reload, then try again." : "That doesn't look like a Budget Ledger backup.");
     delete data.exportedAt;
     var next = data.schemaVersion === 2 ? normalize(data) : normalize(migrateV1toV2(data, iso(TODAY)));
+    if(!next.legacy && D.legacy) next.legacy = D.legacy; // keep the only copy of the old wedding data
     RESTORE = { name:file.name, data:next, old:data.schemaVersion !== 2 };
     var dates = next.tx.map(function(t){ return t.date; }).filter(Boolean).sort();
     var count = function(k){ return next.tx.filter(function(t){ return t.kind === k; }).length; };
@@ -2064,7 +2080,7 @@ initOfflineSupport();
 route();
 if(cloudConfigured()){
   window.otwAuth.ready.then(function(user){
-    if(user){ cloud.user = user; loadFromCloud(); }
+    if(user && !cloud.user){ cloud.user = user; loadFromCloud(); } // onChange may have loaded it already
   });
   // Signed in or out in another tab
   window.otwAuth.onChange(function(user){
