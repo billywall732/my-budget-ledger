@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="docs/cover.svg" alt="My Budget Ledger — personal and wedding budgets, saved to your own private account" width="100%">
+  <img src="docs/cover.svg" alt="My Budget Ledger, saved to your own private account" width="100%">
 </p>
 
 <h1 align="center">My Budget Ledger</h1>
 
 <p align="center">
-  <em>A single-file, no-build budget tracker for personal expenses and a wedding budget. Sign in with Google and it saves to your own private account.</em>
+  <em>A single-file, no-build budget tracker: one budget for spending, income, bills and savings. Sign in with Google and it saves to your own private account.</em>
 </p>
 
 <p align="center">
@@ -28,45 +28,42 @@
 2. Click **Sign In with Google**. Google shares only your name, email address and profile picture.
 3. Start entering, or bring over your data (below).
 
-Not ready to sign in? **Try with sample data** fills the app with made-up numbers. Nothing in the sample is ever saved.
+Not signed in? The app shows made-up demo data you can look around and edit. Nothing in the demo is ever saved.
 
-### Moving over from the Google Drive version
+### Moving over older data
 
-Earlier versions saved a file called `budget-ledger-data.json` to your Google Drive. To move it:
+**Settings → Your data → Restore from backup** takes a backup from any version, including the old two-tracker version and the `budget-ledger-data.json` file the Google Drive version saved. You see what's in it before anything changes.
 
-1. Download `budget-ledger-data.json` from your Google Drive.
-2. Sign in to the app. The first time, it offers **Bring over my Drive file**.
-3. Pick the file and confirm. Everything comes across (budgets, expenses, income, subscriptions, salary setup, vendors and savings goals) and saves to your account.
-
-The Drive file isn't changed or deleted; remove it yourself once you're happy.
+When a signed-in account still holds the old two-tracker data, the app converts it on first load: the personal budget becomes the one budget, and a full copy of the old data stays in the same saved row under `legacy`. Wedding entries and vendors live only in that copy.
 
 ## Features
 
-- **Two trackers**: a personal monthly budget and a separate wedding budget, each with their own categories, subcategories, and history.
-- **Dashboard**: spend-vs-budget by category, monthly trend chart, cash flow chart (income vs. expenses), and a monthly breakdown of where money went.
-- **Expense & income log**: searchable/filterable transaction log with date, amount, category, and payment-method filters.
-- **Payment methods & bank accounts**: track which card or account each transaction used, with running totals per account/card.
-- **Subscriptions**: recurring expenses with billing cycles, tracked separately from one-off purchases.
-- **Recurring income & salary tooling**: model paychecks (weekly/biweekly/semi-monthly/monthly) with pretax/tax deductions and see a net-pay breakdown.
-- **Savings goals**: set targets and track progress toward them.
-- **Vendors** (wedding tracker): tag expenses to vendors and see per-vendor totals.
-- **Bulk import from Excel**: download an `.xlsx` template (with a Lists tab of your categories, cards, accounts, and vendors), fill it in, and upload it back. Every row is previewed with warnings and duplicate detection before anything is added.
-- **CSV/JSON export & import**: export a full backup any time, or restore from one.
-- **Light/dark theme toggle** and a share button for sending the app link to others.
+- **One budget**: categories with subcategories, each with a monthly or yearly budget. Savings categories never count as spending.
+- **Home**: what's left to spend this month with a pace line, income / saved / left over, budgets, bills coming up in the next 14 days, and recent entries.
+- **Expenses and Income**: month by month, with search and a category filter. Expenses has a Recurring tab.
+- **Recurring bills and income**: weekly, every 2 weeks, twice a month, monthly or yearly. Each one is logged automatically on its date.
+- **Salary take-home**: a recurring paycheck can carry its salary breakdown (gross, before-tax deductions, taxes, take-home). More than one salary is fine.
+- **Cards & accounts**: one "Paid with" or "Deposited to" field on every entry.
+- **Analytics**: income vs spending, where it goes (with subcategories), month-end forecast, yearly budgets, savings goals and spending by card.
+- **Import**: a bank CSV or the Excel template. Every row is previewed with warnings and duplicate detection before anything is added.
+- **Export and backup**: CSV of every entry, full JSON backup, and restore with a preview.
+- **Light and dark themes** and a share button.
 
 ## How saving works
 
 - Sign-in is shared by every app on [offthewall.dev](https://offthewall.dev), through [Supabase](https://supabase.com/) Auth with Google (`/shared/auth.js` in the site repo).
-- Each person's ledger is one row in a Supabase (Postgres) table, stored in the same JSON shape as the app's full backup. Row-level security means only its owner can read or change it.
+- Each person's ledger is one row in a Supabase (Postgres) table, stored in the same JSON shape as the app's full backup (`schemaVersion: 2`). Row-level security means only its owner can read or change it.
 - Every save says which version it started from. If the ledger changed in another tab or on another device, the save is refused and the page asks you to reload, so nothing is silently overwritten.
 - Earlier versions are kept automatically (at most one every 30 minutes, the newest 50), and the whole database is backed up nightly.
-- **Manage → Your data → Delete my saved budget** removes your ledger from the server.
+- **Settings → Your data → Delete my saved budget** removes your ledger from the server.
 
 The table, its security rules and their tests live in the site owner's private database repo.
 
 ## Running it locally
 
-This is a static single HTML file with no build step. It loads the shared sign-in from the main site (`/shared/vendor/` and `/shared/auth.js`), so run it alongside the [site repo](https://github.com/billywall732/billywall732.github.io) with this folder served at `/my-budget-ledger/`. On its own, everything except sign-in works, including the sample data.
+This is a static single HTML file with no build step. It loads the shared sign-in from the main site (`/shared/vendor/` and `/shared/auth.js`), so run it alongside the [site repo](https://github.com/billywall732/billywall732.github.io) with this folder served at `/my-budget-ledger/`. On its own, everything except sign-in works, with the demo data.
+
+`node tests/migrate.test.mjs` checks the old-to-new data conversion on a sample. Pass a backup file's path to check it on real data (the file is only read).
 
 Sign-in works locally on `http://localhost:8123`, which is on the Supabase project's list of allowed addresses.
 
