@@ -1,0 +1,2451 @@
+{
+  "budgets": {
+    "personal": {
+      "hint": "Starter categories with placeholder amounts — click any figure to set your own.",
+      "categories": [
+        {
+          "name": "Housing",
+          "budget": 1800,
+          "subcategories": [
+            "Rent/Mortgage",
+            "Property Tax",
+            "HOA Fees",
+            "Home Maintenance",
+            "Home Insurance"
+          ]
+        },
+        {
+          "name": "Groceries",
+          "budget": 500,
+          "subcategories": [
+            "Supermarket",
+            "Warehouse Club",
+            "Specialty/Butcher",
+            "Farmers Market"
+          ]
+        },
+        {
+          "name": "Food & Drink",
+          "budget": 300,
+          "subcategories": [
+            "Restaurant",
+            "Bar",
+            "Coffee",
+            "Fast Food",
+            "Delivery/Takeout",
+            "Happy Hour"
+          ]
+        },
+        {
+          "name": "Transportation",
+          "budget": 300,
+          "subcategories": [
+            "Gas",
+            "Car Payment",
+            "Car Insurance",
+            "Maintenance & Repairs",
+            "Parking & Tolls",
+            "Public Transit",
+            "Rideshare"
+          ]
+        },
+        {
+          "name": "Utilities",
+          "budget": 200,
+          "subcategories": [
+            "Electric",
+            "Gas/Heating",
+            "Water & Sewer",
+            "Trash",
+            "Internet",
+            "Cell Phone"
+          ]
+        },
+        {
+          "name": "Insurance",
+          "budget": 150,
+          "subcategories": [
+            "Health Insurance",
+            "Life Insurance",
+            "Renters/Home Insurance",
+            "Disability Insurance"
+          ]
+        },
+        {
+          "name": "Entertainment",
+          "budget": 150,
+          "subcategories": [
+            "Bar",
+            "Snowboarding",
+            "Mountain Biking",
+            "Rock Climbing",
+            "Surfing",
+            "Video Games",
+            "Movies"
+          ]
+        },
+        {
+          "name": "Savings",
+          "budget": 400,
+          "subcategories": [
+            "401k",
+            "Brokerage",
+            "Roth IRA",
+            "Emergency Fund"
+          ]
+        },
+        {
+          "name": "Other",
+          "budget": 200,
+          "subcategories": [
+            "Subscriptions",
+            "Gifts",
+            "Miscellaneous",
+            "Personal Care"
+          ]
+        }
+      ]
+    },
+    "wedding": {
+      "hint": "Sized as a starting point for a ~100-guest SoCal wedding — replace with your real quotes as they come in.",
+      "categories": [
+        {
+          "name": "Venue",
+          "budget": 8000,
+          "subcategories": [
+            "Site Fee",
+            "Ceremony Site",
+            "Reception Site",
+            "Deposit"
+          ]
+        },
+        {
+          "name": "Catering",
+          "budget": 12000,
+          "subcategories": [
+            "Dinner",
+            "Appetizers",
+            "Cake",
+            "Bar Service",
+            "Tastings"
+          ]
+        },
+        {
+          "name": "Bar",
+          "budget": 3500,
+          "subcategories": [
+            "Alcohol",
+            "Bartending Service",
+            "Mixers & Ice",
+            "Glassware Rental"
+          ]
+        },
+        {
+          "name": "Photo & Video",
+          "budget": 4500,
+          "subcategories": [
+            "Photographer",
+            "Videographer",
+            "Engagement Shoot",
+            "Prints & Albums"
+          ]
+        },
+        {
+          "name": "Attire",
+          "budget": 2500,
+          "subcategories": [
+            "Wedding Dress",
+            "Suit/Tux",
+            "Alterations",
+            "Shoes & Accessories",
+            "Hair & Makeup"
+          ]
+        },
+        {
+          "name": "Flowers & Decor",
+          "budget": 3000,
+          "subcategories": [
+            "Bouquets",
+            "Centerpieces",
+            "Ceremony Decor",
+            "Reception Decor",
+            "Lighting"
+          ]
+        },
+        {
+          "name": "Music & DJ",
+          "budget": 1800,
+          "subcategories": [
+            "Ceremony Music",
+            "Reception DJ/Band",
+            "Sound Equipment"
+          ]
+        },
+        {
+          "name": "Rentals & Other",
+          "budget": 1500,
+          "subcategories": [
+            "Tables & Chairs",
+            "Linens",
+            "Tent",
+            "Dance Floor"
+          ]
+        },
+        {
+          "name": "Staff",
+          "budget": 0,
+          "subcategories": [
+            "Wedding Planner",
+            "Officiant",
+            "Wait Staff Gratuity",
+            "Coordinator"
+          ]
+        },
+        {
+          "name": "Transportation",
+          "budget": 0,
+          "subcategories": [
+            "Getaway Car",
+            "Guest Shuttle",
+            "Wedding Party Transport"
+          ]
+        },
+        {
+          "name": "Gifts",
+          "budget": 0,
+          "subcategories": [
+            "Wedding Party Gifts",
+            "Parent Gifts",
+            "Favors"
+          ]
+        },
+        {
+          "name": "Fees",
+          "budget": 0,
+          "subcategories": [
+            "Marriage License",
+            "Vendor Service Fees",
+            "Permits",
+            "Service Charges"
+          ]
+        }
+      ]
+    }
+  },
+  "expenses": [
+    {
+      "id": "exp-sample1",
+      "tracker": "personal",
+      "date": "2026-06-01",
+      "category": "Housing",
+      "subcategory": "Rent/Mortgage",
+      "amount": 1800,
+      "note": "Rent",
+      "vendor": null,
+      "createdAt": "2026-06-01T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample2",
+      "tracker": "personal",
+      "date": "2026-06-14",
+      "category": "Utilities",
+      "subcategory": "Electric",
+      "amount": 75.47,
+      "note": "Electric bill",
+      "vendor": null,
+      "createdAt": "2026-06-14T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample3",
+      "tracker": "personal",
+      "date": "2026-06-16",
+      "category": "Utilities",
+      "subcategory": "Internet",
+      "amount": 65,
+      "note": "Internet",
+      "vendor": null,
+      "createdAt": "2026-06-16T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample4",
+      "tracker": "personal",
+      "date": "2026-06-18",
+      "category": "Utilities",
+      "subcategory": "Cell Phone",
+      "amount": 55,
+      "note": "Phone plan",
+      "vendor": null,
+      "createdAt": "2026-06-18T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample5",
+      "tracker": "personal",
+      "date": "2026-06-03",
+      "category": "Insurance",
+      "subcategory": "Health Insurance",
+      "amount": 140,
+      "note": "Health insurance",
+      "vendor": null,
+      "createdAt": "2026-06-03T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample6",
+      "tracker": "personal",
+      "date": "2026-06-05",
+      "category": "Transportation",
+      "subcategory": "Car Insurance",
+      "amount": 96,
+      "note": "Car insurance",
+      "vendor": null,
+      "createdAt": "2026-06-05T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample7",
+      "tracker": "personal",
+      "date": "2026-06-20",
+      "category": "Savings",
+      "subcategory": "Roth IRA",
+      "amount": 400,
+      "note": "Roth IRA contribution",
+      "vendor": null,
+      "createdAt": "2026-06-20T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample8",
+      "tracker": "personal",
+      "date": "2026-06-04",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 120.4,
+      "note": "Farmers market",
+      "vendor": null,
+      "createdAt": "2026-06-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample9",
+      "tracker": "personal",
+      "date": "2026-06-11",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 103.43,
+      "note": "Farmers market",
+      "vendor": null,
+      "createdAt": "2026-06-11T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample10",
+      "tracker": "personal",
+      "date": "2026-06-18",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 147.72,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-06-18T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample11",
+      "tracker": "personal",
+      "date": "2026-06-24",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 153.87,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-06-24T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample12",
+      "tracker": "personal",
+      "date": "2026-06-14",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 50.13,
+      "note": "Dinner out",
+      "vendor": null,
+      "createdAt": "2026-06-14T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample13",
+      "tracker": "personal",
+      "date": "2026-06-28",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 25.09,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-06-28T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample14",
+      "tracker": "personal",
+      "date": "2026-06-02",
+      "category": "Food & Drink",
+      "subcategory": "Bar",
+      "amount": 41.36,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-06-02T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample15",
+      "tracker": "personal",
+      "date": "2026-06-04",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 34.98,
+      "note": "Dinner out",
+      "vendor": null,
+      "createdAt": "2026-06-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample16",
+      "tracker": "personal",
+      "date": "2026-06-05",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 46.57,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-06-05T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample17",
+      "tracker": "personal",
+      "date": "2026-06-07",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 35.63,
+      "note": "Dinner out",
+      "vendor": null,
+      "createdAt": "2026-06-07T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample18",
+      "tracker": "personal",
+      "date": "2026-06-04",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 53.45,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-06-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample19",
+      "tracker": "personal",
+      "date": "2026-06-17",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 51.45,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-06-17T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample20",
+      "tracker": "personal",
+      "date": "2026-06-09",
+      "category": "Entertainment",
+      "subcategory": "Snowboarding",
+      "amount": 32.67,
+      "note": "Board wax and leash",
+      "vendor": null,
+      "createdAt": "2026-06-09T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample21",
+      "tracker": "personal",
+      "date": "2026-06-22",
+      "category": "Other",
+      "subcategory": "Gifts",
+      "amount": 33.53,
+      "note": "Household stuff",
+      "vendor": null,
+      "createdAt": "2026-06-22T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample22",
+      "tracker": "personal",
+      "date": "2026-07-01",
+      "category": "Housing",
+      "subcategory": "Rent/Mortgage",
+      "amount": 1800,
+      "note": "Rent",
+      "vendor": null,
+      "createdAt": "2026-07-01T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample23",
+      "tracker": "personal",
+      "date": "2026-07-14",
+      "category": "Utilities",
+      "subcategory": "Electric",
+      "amount": 115.6,
+      "note": "Electric bill",
+      "vendor": null,
+      "createdAt": "2026-07-14T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample24",
+      "tracker": "personal",
+      "date": "2026-07-16",
+      "category": "Utilities",
+      "subcategory": "Internet",
+      "amount": 65,
+      "note": "Internet",
+      "vendor": null,
+      "createdAt": "2026-07-16T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample25",
+      "tracker": "personal",
+      "date": "2026-07-18",
+      "category": "Utilities",
+      "subcategory": "Cell Phone",
+      "amount": 55,
+      "note": "Phone plan",
+      "vendor": null,
+      "createdAt": "2026-07-18T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample26",
+      "tracker": "personal",
+      "date": "2026-07-03",
+      "category": "Insurance",
+      "subcategory": "Health Insurance",
+      "amount": 140,
+      "note": "Health insurance",
+      "vendor": null,
+      "createdAt": "2026-07-03T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample27",
+      "tracker": "personal",
+      "date": "2026-07-05",
+      "category": "Transportation",
+      "subcategory": "Car Insurance",
+      "amount": 96,
+      "note": "Car insurance",
+      "vendor": null,
+      "createdAt": "2026-07-05T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample28",
+      "tracker": "personal",
+      "date": "2026-07-20",
+      "category": "Savings",
+      "subcategory": "Roth IRA",
+      "amount": 400,
+      "note": "Roth IRA contribution",
+      "vendor": null,
+      "createdAt": "2026-07-20T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample29",
+      "tracker": "personal",
+      "date": "2026-07-02",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 156.47,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-07-02T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample30",
+      "tracker": "personal",
+      "date": "2026-07-09",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 94.26,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-07-09T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample31",
+      "tracker": "personal",
+      "date": "2026-07-18",
+      "category": "Groceries",
+      "subcategory": "Farmers Market",
+      "amount": 106.27,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-07-18T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample32",
+      "tracker": "personal",
+      "date": "2026-07-23",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 143.91,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-07-23T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample33",
+      "tracker": "personal",
+      "date": "2026-07-05",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 61.56,
+      "note": "Coffee",
+      "vendor": null,
+      "createdAt": "2026-07-05T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample34",
+      "tracker": "personal",
+      "date": "2026-07-23",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 56.17,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-07-23T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample35",
+      "tracker": "personal",
+      "date": "2026-07-18",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 13.09,
+      "note": "Happy hour",
+      "vendor": null,
+      "createdAt": "2026-07-18T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample36",
+      "tracker": "personal",
+      "date": "2026-07-28",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 69.67,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-07-28T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample37",
+      "tracker": "personal",
+      "date": "2026-07-11",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 76.5,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-07-11T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample38",
+      "tracker": "personal",
+      "date": "2026-07-02",
+      "category": "Food & Drink",
+      "subcategory": "Bar",
+      "amount": 19.48,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-07-02T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample39",
+      "tracker": "personal",
+      "date": "2026-07-04",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 65.95,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-07-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample40",
+      "tracker": "personal",
+      "date": "2026-07-17",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 46.7,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-07-17T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample41",
+      "tracker": "personal",
+      "date": "2026-07-10",
+      "category": "Entertainment",
+      "subcategory": "Surfing",
+      "amount": 95.72,
+      "note": "Board wax and leash",
+      "vendor": null,
+      "createdAt": "2026-07-10T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample42",
+      "tracker": "personal",
+      "date": "2026-07-22",
+      "category": "Other",
+      "subcategory": "Gifts",
+      "amount": 21.04,
+      "note": "Haircut",
+      "vendor": null,
+      "createdAt": "2026-07-22T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample43",
+      "tracker": "personal",
+      "date": "2026-08-01",
+      "category": "Housing",
+      "subcategory": "Rent/Mortgage",
+      "amount": 1800,
+      "note": "Rent",
+      "vendor": null,
+      "createdAt": "2026-08-01T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample44",
+      "tracker": "personal",
+      "date": "2026-08-14",
+      "category": "Utilities",
+      "subcategory": "Electric",
+      "amount": 108.6,
+      "note": "Electric bill",
+      "vendor": null,
+      "createdAt": "2026-08-14T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample45",
+      "tracker": "personal",
+      "date": "2026-08-16",
+      "category": "Utilities",
+      "subcategory": "Internet",
+      "amount": 65,
+      "note": "Internet",
+      "vendor": null,
+      "createdAt": "2026-08-16T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample46",
+      "tracker": "personal",
+      "date": "2026-08-18",
+      "category": "Utilities",
+      "subcategory": "Cell Phone",
+      "amount": 55,
+      "note": "Phone plan",
+      "vendor": null,
+      "createdAt": "2026-08-18T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample47",
+      "tracker": "personal",
+      "date": "2026-08-03",
+      "category": "Insurance",
+      "subcategory": "Health Insurance",
+      "amount": 140,
+      "note": "Health insurance",
+      "vendor": null,
+      "createdAt": "2026-08-03T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample48",
+      "tracker": "personal",
+      "date": "2026-08-05",
+      "category": "Transportation",
+      "subcategory": "Car Insurance",
+      "amount": 96,
+      "note": "Car insurance",
+      "vendor": null,
+      "createdAt": "2026-08-05T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample49",
+      "tracker": "personal",
+      "date": "2026-08-20",
+      "category": "Savings",
+      "subcategory": "Roth IRA",
+      "amount": 400,
+      "note": "Roth IRA contribution",
+      "vendor": null,
+      "createdAt": "2026-08-20T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample50",
+      "tracker": "personal",
+      "date": "2026-08-03",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 101.27,
+      "note": "Farmers market",
+      "vendor": null,
+      "createdAt": "2026-08-03T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample51",
+      "tracker": "personal",
+      "date": "2026-08-11",
+      "category": "Groceries",
+      "subcategory": "Farmers Market",
+      "amount": 136.52,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-08-11T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample52",
+      "tracker": "personal",
+      "date": "2026-08-19",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 91.67,
+      "note": "Farmers market",
+      "vendor": null,
+      "createdAt": "2026-08-19T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample53",
+      "tracker": "personal",
+      "date": "2026-08-23",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 141.62,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-08-23T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample54",
+      "tracker": "personal",
+      "date": "2026-08-02",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 16.78,
+      "note": "Happy hour",
+      "vendor": null,
+      "createdAt": "2026-08-02T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample55",
+      "tracker": "personal",
+      "date": "2026-08-25",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 13.03,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-08-25T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample56",
+      "tracker": "personal",
+      "date": "2026-08-08",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 12.07,
+      "note": "Tacos",
+      "vendor": null,
+      "createdAt": "2026-08-08T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample57",
+      "tracker": "personal",
+      "date": "2026-08-14",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 42.42,
+      "note": "Dinner out",
+      "vendor": null,
+      "createdAt": "2026-08-14T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample58",
+      "tracker": "personal",
+      "date": "2026-08-13",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 50.56,
+      "note": "Coffee",
+      "vendor": null,
+      "createdAt": "2026-08-13T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample59",
+      "tracker": "personal",
+      "date": "2026-08-14",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 18.74,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-08-14T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample60",
+      "tracker": "personal",
+      "date": "2026-08-04",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 58.74,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-08-04T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample61",
+      "tracker": "personal",
+      "date": "2026-08-17",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 68.5,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-08-17T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample62",
+      "tracker": "personal",
+      "date": "2026-08-22",
+      "category": "Other",
+      "subcategory": "Personal Care",
+      "amount": 84.13,
+      "note": "Haircut",
+      "vendor": null,
+      "createdAt": "2026-08-22T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample63",
+      "tracker": "personal",
+      "date": "2026-09-01",
+      "category": "Housing",
+      "subcategory": "Rent/Mortgage",
+      "amount": 1800,
+      "note": "Rent",
+      "vendor": null,
+      "createdAt": "2026-09-01T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample64",
+      "tracker": "personal",
+      "date": "2026-09-14",
+      "category": "Utilities",
+      "subcategory": "Electric",
+      "amount": 88.99,
+      "note": "Electric bill",
+      "vendor": null,
+      "createdAt": "2026-09-14T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample65",
+      "tracker": "personal",
+      "date": "2026-09-16",
+      "category": "Utilities",
+      "subcategory": "Internet",
+      "amount": 65,
+      "note": "Internet",
+      "vendor": null,
+      "createdAt": "2026-09-16T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample66",
+      "tracker": "personal",
+      "date": "2026-09-18",
+      "category": "Utilities",
+      "subcategory": "Cell Phone",
+      "amount": 55,
+      "note": "Phone plan",
+      "vendor": null,
+      "createdAt": "2026-09-18T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample67",
+      "tracker": "personal",
+      "date": "2026-09-03",
+      "category": "Insurance",
+      "subcategory": "Health Insurance",
+      "amount": 140,
+      "note": "Health insurance",
+      "vendor": null,
+      "createdAt": "2026-09-03T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample68",
+      "tracker": "personal",
+      "date": "2026-09-05",
+      "category": "Transportation",
+      "subcategory": "Car Insurance",
+      "amount": 96,
+      "note": "Car insurance",
+      "vendor": null,
+      "createdAt": "2026-09-05T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample69",
+      "tracker": "personal",
+      "date": "2026-09-20",
+      "category": "Savings",
+      "subcategory": "Roth IRA",
+      "amount": 400,
+      "note": "Roth IRA contribution",
+      "vendor": null,
+      "createdAt": "2026-09-20T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample70",
+      "tracker": "personal",
+      "date": "2026-09-02",
+      "category": "Groceries",
+      "subcategory": "Farmers Market",
+      "amount": 87.08,
+      "note": "Farmers market",
+      "vendor": null,
+      "createdAt": "2026-09-02T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample71",
+      "tracker": "personal",
+      "date": "2026-09-09",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 126.29,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-09-09T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample72",
+      "tracker": "personal",
+      "date": "2026-09-19",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 150.58,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-09-19T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample73",
+      "tracker": "personal",
+      "date": "2026-09-24",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 142.74,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-09-24T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample74",
+      "tracker": "personal",
+      "date": "2026-09-10",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 53.49,
+      "note": "Dinner out",
+      "vendor": null,
+      "createdAt": "2026-09-10T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample75",
+      "tracker": "personal",
+      "date": "2026-09-11",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 8.29,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-09-11T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample76",
+      "tracker": "personal",
+      "date": "2026-09-19",
+      "category": "Food & Drink",
+      "subcategory": "Bar",
+      "amount": 49.25,
+      "note": "Tacos",
+      "vendor": null,
+      "createdAt": "2026-09-19T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample77",
+      "tracker": "personal",
+      "date": "2026-09-12",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 7.35,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-09-12T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample78",
+      "tracker": "personal",
+      "date": "2026-09-12",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 10.17,
+      "note": "Tacos",
+      "vendor": null,
+      "createdAt": "2026-09-12T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample79",
+      "tracker": "personal",
+      "date": "2026-09-03",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 50.79,
+      "note": "Happy hour",
+      "vendor": null,
+      "createdAt": "2026-09-03T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample80",
+      "tracker": "personal",
+      "date": "2026-09-04",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 63.57,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-09-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample81",
+      "tracker": "personal",
+      "date": "2026-09-17",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 65.42,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-09-17T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample82",
+      "tracker": "personal",
+      "date": "2026-09-18",
+      "category": "Entertainment",
+      "subcategory": "Surfing",
+      "amount": 176.84,
+      "note": "Lift ticket",
+      "vendor": null,
+      "createdAt": "2026-09-18T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample83",
+      "tracker": "personal",
+      "date": "2026-09-22",
+      "category": "Other",
+      "subcategory": "Personal Care",
+      "amount": 39.11,
+      "note": "Birthday gift",
+      "vendor": null,
+      "createdAt": "2026-09-22T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample84",
+      "tracker": "personal",
+      "date": "2026-10-01",
+      "category": "Housing",
+      "subcategory": "Rent/Mortgage",
+      "amount": 1800,
+      "note": "Rent",
+      "vendor": null,
+      "createdAt": "2026-10-01T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample85",
+      "tracker": "personal",
+      "date": "2026-10-14",
+      "category": "Utilities",
+      "subcategory": "Electric",
+      "amount": 78.69,
+      "note": "Electric bill",
+      "vendor": null,
+      "createdAt": "2026-10-14T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample86",
+      "tracker": "personal",
+      "date": "2026-10-16",
+      "category": "Utilities",
+      "subcategory": "Internet",
+      "amount": 65,
+      "note": "Internet",
+      "vendor": null,
+      "createdAt": "2026-10-16T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample87",
+      "tracker": "personal",
+      "date": "2026-10-18",
+      "category": "Utilities",
+      "subcategory": "Cell Phone",
+      "amount": 55,
+      "note": "Phone plan",
+      "vendor": null,
+      "createdAt": "2026-10-18T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample88",
+      "tracker": "personal",
+      "date": "2026-10-03",
+      "category": "Insurance",
+      "subcategory": "Health Insurance",
+      "amount": 140,
+      "note": "Health insurance",
+      "vendor": null,
+      "createdAt": "2026-10-03T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample89",
+      "tracker": "personal",
+      "date": "2026-10-05",
+      "category": "Transportation",
+      "subcategory": "Car Insurance",
+      "amount": 96,
+      "note": "Car insurance",
+      "vendor": null,
+      "createdAt": "2026-10-05T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample90",
+      "tracker": "personal",
+      "date": "2026-10-20",
+      "category": "Savings",
+      "subcategory": "Roth IRA",
+      "amount": 400,
+      "note": "Roth IRA contribution",
+      "vendor": null,
+      "createdAt": "2026-10-20T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample91",
+      "tracker": "personal",
+      "date": "2026-10-04",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 121.71,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-10-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample92",
+      "tracker": "personal",
+      "date": "2026-10-11",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 119.45,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-10-11T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample93",
+      "tracker": "personal",
+      "date": "2026-10-17",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 143.75,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-10-17T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample94",
+      "tracker": "personal",
+      "date": "2026-10-24",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 124.25,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-10-24T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample95",
+      "tracker": "personal",
+      "date": "2026-10-21",
+      "category": "Food & Drink",
+      "subcategory": "Bar",
+      "amount": 50.5,
+      "note": "Brunch",
+      "vendor": null,
+      "createdAt": "2026-10-21T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample96",
+      "tracker": "personal",
+      "date": "2026-10-14",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 45.28,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-10-14T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample97",
+      "tracker": "personal",
+      "date": "2026-10-22",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 23.61,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-10-22T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample98",
+      "tracker": "personal",
+      "date": "2026-10-07",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 81.3,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-10-07T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample99",
+      "tracker": "personal",
+      "date": "2026-10-13",
+      "category": "Food & Drink",
+      "subcategory": "Delivery/Takeout",
+      "amount": 54.65,
+      "note": "Happy hour",
+      "vendor": null,
+      "createdAt": "2026-10-13T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample100",
+      "tracker": "personal",
+      "date": "2026-10-03",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 88.96,
+      "note": "Tacos",
+      "vendor": null,
+      "createdAt": "2026-10-03T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample101",
+      "tracker": "personal",
+      "date": "2026-10-04",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 65.09,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-10-04T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample102",
+      "tracker": "personal",
+      "date": "2026-10-17",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 49.74,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-10-17T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample103",
+      "tracker": "personal",
+      "date": "2026-10-22",
+      "category": "Other",
+      "subcategory": "Gifts",
+      "amount": 71.75,
+      "note": "Birthday gift",
+      "vendor": null,
+      "createdAt": "2026-10-22T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample104",
+      "tracker": "personal",
+      "date": "2026-11-01",
+      "category": "Housing",
+      "subcategory": "Rent/Mortgage",
+      "amount": 1800,
+      "note": "Rent",
+      "vendor": null,
+      "createdAt": "2026-11-01T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample105",
+      "tracker": "personal",
+      "date": "2026-11-14",
+      "category": "Utilities",
+      "subcategory": "Electric",
+      "amount": 85.01,
+      "note": "Electric bill",
+      "vendor": null,
+      "createdAt": "2026-11-14T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample106",
+      "tracker": "personal",
+      "date": "2026-11-16",
+      "category": "Utilities",
+      "subcategory": "Internet",
+      "amount": 65,
+      "note": "Internet",
+      "vendor": null,
+      "createdAt": "2026-11-16T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample107",
+      "tracker": "personal",
+      "date": "2026-11-18",
+      "category": "Utilities",
+      "subcategory": "Cell Phone",
+      "amount": 55,
+      "note": "Phone plan",
+      "vendor": null,
+      "createdAt": "2026-11-18T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample108",
+      "tracker": "personal",
+      "date": "2026-11-03",
+      "category": "Insurance",
+      "subcategory": "Health Insurance",
+      "amount": 140,
+      "note": "Health insurance",
+      "vendor": null,
+      "createdAt": "2026-11-03T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample109",
+      "tracker": "personal",
+      "date": "2026-11-05",
+      "category": "Transportation",
+      "subcategory": "Car Insurance",
+      "amount": 96,
+      "note": "Car insurance",
+      "vendor": null,
+      "createdAt": "2026-11-05T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample110",
+      "tracker": "personal",
+      "date": "2026-11-20",
+      "category": "Savings",
+      "subcategory": "Roth IRA",
+      "amount": 400,
+      "note": "Roth IRA contribution",
+      "vendor": null,
+      "createdAt": "2026-11-20T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample111",
+      "tracker": "personal",
+      "date": "2026-11-04",
+      "category": "Groceries",
+      "subcategory": "Supermarket",
+      "amount": 115.05,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-11-04T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample112",
+      "tracker": "personal",
+      "date": "2026-11-12",
+      "category": "Groceries",
+      "subcategory": "Farmers Market",
+      "amount": 146.61,
+      "note": "Weekly groceries",
+      "vendor": null,
+      "createdAt": "2026-11-12T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample113",
+      "tracker": "personal",
+      "date": "2026-11-18",
+      "category": "Groceries",
+      "subcategory": "Farmers Market",
+      "amount": 143.29,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-11-18T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample114",
+      "tracker": "personal",
+      "date": "2026-11-24",
+      "category": "Groceries",
+      "subcategory": "Warehouse Club",
+      "amount": 102.52,
+      "note": "Costco run",
+      "vendor": null,
+      "createdAt": "2026-11-24T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample115",
+      "tracker": "personal",
+      "date": "2026-11-08",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 48.11,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-11-08T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample116",
+      "tracker": "personal",
+      "date": "2026-11-23",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 7.47,
+      "note": "Coffee",
+      "vendor": null,
+      "createdAt": "2026-11-23T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample117",
+      "tracker": "personal",
+      "date": "2026-11-22",
+      "category": "Food & Drink",
+      "subcategory": "Restaurant",
+      "amount": 34.68,
+      "note": "Dinner out",
+      "vendor": null,
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample118",
+      "tracker": "personal",
+      "date": "2026-11-17",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 19.12,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-11-17T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample119",
+      "tracker": "personal",
+      "date": "2026-11-27",
+      "category": "Food & Drink",
+      "subcategory": "Coffee",
+      "amount": 31.48,
+      "note": "Coffee",
+      "vendor": null,
+      "createdAt": "2026-11-27T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample120",
+      "tracker": "personal",
+      "date": "2026-11-04",
+      "category": "Food & Drink",
+      "subcategory": "Bar",
+      "amount": 26.87,
+      "note": "Pizza night",
+      "vendor": null,
+      "createdAt": "2026-11-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample121",
+      "tracker": "personal",
+      "date": "2026-11-04",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 64.25,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-11-04T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample122",
+      "tracker": "personal",
+      "date": "2026-11-17",
+      "category": "Transportation",
+      "subcategory": "Gas",
+      "amount": 68.98,
+      "note": "Gas",
+      "vendor": null,
+      "createdAt": "2026-11-17T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-sample123",
+      "tracker": "personal",
+      "date": "2026-11-20",
+      "category": "Entertainment",
+      "subcategory": "Mountain Biking",
+      "amount": 86.47,
+      "note": "Movie night",
+      "vendor": null,
+      "createdAt": "2026-11-20T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample124",
+      "tracker": "personal",
+      "date": "2026-11-22",
+      "category": "Other",
+      "subcategory": "Miscellaneous",
+      "amount": 55.8,
+      "note": "Birthday gift",
+      "vendor": null,
+      "createdAt": "2026-11-22T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample125",
+      "tracker": "wedding",
+      "date": "2026-10-29",
+      "category": "Venue",
+      "subcategory": null,
+      "amount": 4000,
+      "note": "Deposit: Seaside Gardens",
+      "vendor": "Seaside Gardens",
+      "createdAt": "2026-10-29T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1",
+      "vendorId": "vendor-sample-1"
+    },
+    {
+      "id": "exp-sample126",
+      "tracker": "wedding",
+      "date": "2026-10-06",
+      "category": "Catering",
+      "subcategory": null,
+      "amount": 3000,
+      "note": "Deposit: Golden Fork Catering",
+      "vendor": "Golden Fork Catering",
+      "createdAt": "2026-10-06T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1",
+      "vendorId": "vendor-sample-2"
+    },
+    {
+      "id": "exp-sample127",
+      "tracker": "wedding",
+      "date": "2026-09-13",
+      "category": "Photo & Video",
+      "subcategory": null,
+      "amount": 1500,
+      "note": "Deposit: Lens & Light Studio",
+      "vendor": "Lens & Light Studio",
+      "createdAt": "2026-09-13T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1",
+      "vendorId": "vendor-sample-3"
+    },
+    {
+      "id": "exp-sample128",
+      "tracker": "wedding",
+      "date": "2026-08-21",
+      "category": "Flowers & Decor",
+      "subcategory": null,
+      "amount": 500,
+      "note": "Deposit: Petal Co.",
+      "vendor": "Petal Co.",
+      "createdAt": "2026-08-21T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1",
+      "vendorId": "vendor-sample-4"
+    },
+    {
+      "id": "exp-sample129",
+      "tracker": "wedding",
+      "date": "2026-07-29",
+      "category": "Music & DJ",
+      "subcategory": null,
+      "amount": 400,
+      "note": "Deposit: DJ Night Shift",
+      "vendor": "DJ Night Shift",
+      "createdAt": "2026-07-29T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-1",
+      "vendorId": "vendor-sample-5"
+    },
+    {
+      "id": "exp-sample130",
+      "tracker": "wedding",
+      "date": "2026-10-19",
+      "category": "Attire",
+      "subcategory": "Suit/Tux",
+      "amount": 650,
+      "note": "Suit",
+      "vendor": null,
+      "createdAt": "2026-10-19T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-sample131",
+      "tracker": "wedding",
+      "date": "2026-11-02",
+      "category": "Attire",
+      "subcategory": "Wedding Dress",
+      "amount": 1450,
+      "note": "Dress",
+      "vendor": null,
+      "createdAt": "2026-11-02T12:00:00.000Z",
+      "paymentType": "cash",
+      "cardId": null
+    },
+    {
+      "id": "exp-sample132",
+      "tracker": "wedding",
+      "date": "2026-11-25",
+      "category": "Catering",
+      "subcategory": "Tastings",
+      "amount": 120,
+      "note": "Menu tasting",
+      "vendor": null,
+      "createdAt": "2026-11-25T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample133",
+      "tracker": "wedding",
+      "date": "2026-11-26",
+      "category": "Rentals & Other",
+      "subcategory": "Linens",
+      "amount": 280,
+      "note": "Table linens",
+      "vendor": null,
+      "createdAt": "2026-11-26T12:00:00.000Z",
+      "paymentType": "bank_transfer",
+      "cardId": "bank-sample-1"
+    },
+    {
+      "id": "exp-sample134",
+      "tracker": "wedding",
+      "date": "2026-11-28",
+      "category": "Photo & Video",
+      "subcategory": "Engagement Shoot",
+      "amount": 350,
+      "note": "Engagement shoot",
+      "vendor": null,
+      "createdAt": "2026-11-28T12:00:00.000Z",
+      "paymentType": "credit",
+      "cardId": "card-sample-2"
+    },
+    {
+      "id": "exp-edge-orphan",
+      "tracker": "personal",
+      "date": "2026-06-01",
+      "category": "Pets",
+      "subcategory": null,
+      "amount": 42.5,
+      "note": "Vet visit",
+      "vendor": "Vet",
+      "paymentType": "credit",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-edge-miles",
+      "tracker": "personal",
+      "date": "2026-06-01",
+      "category": "Entertainment",
+      "subcategory": "Movies",
+      "amount": 120,
+      "note": "Paid with points",
+      "vendor": null,
+      "paymentType": "miles",
+      "cardId": "card-sample-1"
+    },
+    {
+      "id": "exp-edge-oldpm",
+      "tracker": "personal",
+      "date": "2026-06-01",
+      "category": "Groceries",
+      "subcategory": null,
+      "amount": 33.1,
+      "note": "Old shape",
+      "vendor": null,
+      "paymentMethodId": "card-sample-1"
+    },
+    {
+      "id": "exp-edge-nocard",
+      "tracker": "personal",
+      "date": "2026-06-01",
+      "category": "Other",
+      "subcategory": null,
+      "amount": 12,
+      "note": "Card not chosen",
+      "vendor": null,
+      "paymentType": "credit",
+      "cardId": null
+    },
+    {
+      "id": "exp-edge-sub",
+      "tracker": "personal",
+      "date": "2026-06-01",
+      "category": "Other",
+      "subcategory": "Subscriptions",
+      "amount": 15.49,
+      "note": "Subscription: Streaming",
+      "vendor": null,
+      "paymentType": "credit",
+      "cardId": "card-sample-2",
+      "subscriptionId": "sub-sample-1"
+    }
+  ],
+  "paymentMethods": {
+    "items": [
+      {
+        "id": "card-sample-1",
+        "name": "Sapphire Preferred",
+        "last4": "4821"
+      },
+      {
+        "id": "card-sample-2",
+        "name": "Gold Card",
+        "last4": "1009"
+      }
+    ]
+  },
+  "bankAccounts": {
+    "items": [
+      {
+        "id": "bank-sample-1",
+        "name": "Checking",
+        "last4": "7733"
+      }
+    ]
+  },
+  "subscriptions": {
+    "personal": {
+      "items": [
+        {
+          "id": "sub-sample-1",
+          "name": "Streaming",
+          "amount": 15.49,
+          "cycle": "monthly",
+          "category": "Other",
+          "subcategory": "Subscriptions",
+          "vendor": null,
+          "paymentType": "credit",
+          "cardId": "card-sample-2",
+          "nextDate": "2026-12-07",
+          "note": null
+        },
+        {
+          "id": "sub-sample-2",
+          "name": "Music",
+          "amount": 10.99,
+          "cycle": "monthly",
+          "category": "Other",
+          "subcategory": "Subscriptions",
+          "vendor": null,
+          "paymentType": "credit",
+          "cardId": "card-sample-2",
+          "nextDate": "2026-12-15",
+          "note": null
+        },
+        {
+          "id": "sub-sample-3",
+          "name": "Gym",
+          "amount": 45,
+          "cycle": "monthly",
+          "category": "Other",
+          "subcategory": "Personal Care",
+          "vendor": null,
+          "paymentType": "credit",
+          "cardId": "card-sample-1",
+          "nextDate": "2026-12-02",
+          "note": null
+        }
+      ]
+    },
+    "wedding": {
+      "items": []
+    }
+  },
+  "income": {
+    "personal": {
+      "items": [
+        {
+          "id": "inc-sample135",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-06-01",
+          "note": null
+        },
+        {
+          "id": "inc-sample136",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-06-15",
+          "note": null
+        },
+        {
+          "id": "inc-sample137",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-07-01",
+          "note": null
+        },
+        {
+          "id": "inc-sample138",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-07-15",
+          "note": null
+        },
+        {
+          "id": "inc-sample139",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-08-01",
+          "note": null
+        },
+        {
+          "id": "inc-sample140",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-08-15",
+          "note": null
+        },
+        {
+          "id": "inc-sample141",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-09-01",
+          "note": null
+        },
+        {
+          "id": "inc-sample142",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-09-15",
+          "note": null
+        },
+        {
+          "id": "inc-sample143",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-10-01",
+          "note": null
+        },
+        {
+          "id": "inc-sample144",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-10-15",
+          "note": null
+        },
+        {
+          "id": "inc-sample145",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-11-01",
+          "note": null
+        },
+        {
+          "id": "inc-sample146",
+          "source": "Paycheck",
+          "type": "salary",
+          "amount": 3050,
+          "date": "2026-11-15",
+          "note": null
+        },
+        {
+          "id": "inc-sample147",
+          "source": "Quarterly bonus",
+          "type": "bonus",
+          "amount": 1200,
+          "date": "2026-10-11",
+          "note": null
+        },
+        {
+          "id": "inc-edge-custom",
+          "source": "Side gig",
+          "type": "itype-custom",
+          "amount": 300,
+          "date": "2026-06-01",
+          "note": null,
+          "recurringIncomeId": "rinc-edge-side"
+        }
+      ]
+    },
+    "wedding": {
+      "items": [
+        {
+          "id": "inc-sample148",
+          "source": "Wedding savings transfer",
+          "type": "other",
+          "amount": 6000,
+          "date": "2026-09-19",
+          "note": null
+        },
+        {
+          "id": "inc-sample149",
+          "source": "Gift from family",
+          "type": "gift",
+          "amount": 3000,
+          "date": "2026-10-26",
+          "note": null
+        },
+        {
+          "id": "inc-sample150",
+          "source": "Monthly wedding savings",
+          "type": "other",
+          "amount": 800,
+          "date": "2026-11-01",
+          "note": null
+        }
+      ]
+    }
+  },
+  "recurringIncome": {
+    "personal": {
+      "items": [
+        {
+          "id": "rinc-edge-salary",
+          "source": "Salary (net)",
+          "type": "salary",
+          "amount": 2900,
+          "frequency": "semimonthly",
+          "nextDate": "2099-01-01",
+          "startDate": "2025-01-01",
+          "fromSalary": true
+        },
+        {
+          "id": "rinc-edge-side",
+          "source": "Side gig",
+          "type": "itype-custom",
+          "subcategory": null,
+          "vendor": null,
+          "amount": 300,
+          "frequency": "monthly",
+          "nextDate": "2099-01-05",
+          "note": ""
+        }
+      ]
+    },
+    "wedding": {
+      "items": [
+        {
+          "id": "rinc-edge-wed",
+          "source": "Wedding fund",
+          "type": "other",
+          "amount": 500,
+          "frequency": "monthly",
+          "nextDate": "2099-01-01"
+        }
+      ]
+    }
+  },
+  "salarySetup": {
+    "annualSalary": 98000,
+    "payFrequency": "semimonthly",
+    "startDate": "2025-10-24",
+    "deductions": [
+      {
+        "id": "ded-sample-1",
+        "name": "401k",
+        "kind": "percent",
+        "value": 6,
+        "category": "pretax"
+      },
+      {
+        "id": "ded-sample-2",
+        "name": "Health insurance",
+        "kind": "flat",
+        "value": 65,
+        "category": "pretax"
+      },
+      {
+        "id": "ded-sample-3",
+        "name": "Federal tax",
+        "kind": "percent",
+        "value": 14,
+        "category": "tax"
+      },
+      {
+        "id": "ded-sample-4",
+        "name": "State tax",
+        "kind": "percent",
+        "value": 5,
+        "category": "tax"
+      }
+    ]
+  },
+  "vendors": {
+    "wedding": {
+      "items": [
+        {
+          "id": "vendor-sample-1",
+          "name": "Seaside Gardens",
+          "category": "Venue",
+          "total": 8000,
+          "paid": 4000,
+          "dueDate": "2027-02-26",
+          "paymentType": "credit",
+          "cardId": "card-sample-1"
+        },
+        {
+          "id": "vendor-sample-2",
+          "name": "Golden Fork Catering",
+          "category": "Catering",
+          "total": 11500,
+          "paid": 3000,
+          "dueDate": "2027-03-28",
+          "paymentType": "credit",
+          "cardId": "card-sample-1"
+        },
+        {
+          "id": "vendor-sample-3",
+          "name": "Lens & Light Studio",
+          "category": "Photo & Video",
+          "total": 4200,
+          "paid": 1500,
+          "dueDate": "2027-01-27",
+          "paymentType": "credit",
+          "cardId": "card-sample-1"
+        },
+        {
+          "id": "vendor-sample-4",
+          "name": "Petal Co.",
+          "category": "Flowers & Decor",
+          "total": 2800,
+          "paid": 500,
+          "dueDate": "2027-02-11",
+          "paymentType": "credit",
+          "cardId": "card-sample-1"
+        },
+        {
+          "id": "vendor-sample-5",
+          "name": "DJ Night Shift",
+          "category": "Music & DJ",
+          "total": 1600,
+          "paid": 400,
+          "dueDate": "2027-03-08",
+          "paymentType": "credit",
+          "cardId": "card-sample-1"
+        }
+      ]
+    }
+  },
+  "savingsGoals": {
+    "items": [
+      {
+        "id": "goal-sample-1",
+        "name": "Emergency fund",
+        "target": 10000,
+        "current": 6200,
+        "monthlyContribution": 400,
+        "dueDate": null,
+        "createdAt": "2026-05-12"
+      },
+      {
+        "id": "goal-sample-2",
+        "name": "Honeymoon",
+        "target": 6000,
+        "current": 1800,
+        "monthlyContribution": 300,
+        "dueDate": "2027-07-26",
+        "createdAt": "2026-08-30"
+      }
+    ]
+  },
+  "changeLog": [
+    {
+      "at": "2026-01-01T00:00:00Z",
+      "by": "Test",
+      "tracker": "personal",
+      "summary": "x"
+    }
+  ],
+  "incomeTypes": [
+    {
+      "id": "salary",
+      "label": "Salary",
+      "emoji": "x"
+    },
+    {
+      "id": "bonus",
+      "label": "Bonus",
+      "emoji": "x"
+    },
+    {
+      "id": "gift",
+      "label": "Gift",
+      "emoji": "x"
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "emoji": "x"
+    },
+    {
+      "id": "itype-custom",
+      "label": "Side hustle",
+      "emoji": "x"
+    }
+  ],
+  "version": 1,
+  "exportedAt": "2026-11-28T00:00:00.000Z"
+}
