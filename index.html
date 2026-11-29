@@ -61,8 +61,11 @@ try{ var t0 = localStorage.getItem("budgetLedgerTheme"); if(t0 === "editorial"){
 }
 
 * { box-sizing:border-box; }
-html, body { min-height:100%; }
+html, body { min-height:100%; overflow-x:hidden; overflow-x:clip; }
+/* manipulation: no double-tap zoom, pinch-zoom still works */
+html { touch-action:manipulation; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
 body {
+  overscroll-behavior-y:none;
   margin:0; font:15px/1.5 var(--sans); color:var(--ink);
   background-color:var(--bg);
   background-image:radial-gradient(var(--dot) 1px, transparent 1.2px); background-size:22px 22px;
@@ -82,7 +85,7 @@ svg.i { width:20px; height:20px; flex:none; stroke:currentColor; fill:none; stro
 .hit::after { content:""; position:absolute; left:50%; top:50%; width:max(100%, 44px); height:max(100%, 44px); transform:translate(-50%,-50%); }
 
 /* ---------- shell ---------- */
-.shell { min-height:100vh; }
+.shell { min-height:100vh; min-height:100dvh; }
 .sidenav { display:none; }
 .topbar {
   position:sticky; top:env(safe-area-inset-top,0px); z-index:20;
@@ -377,7 +380,7 @@ button.goal:first-child { border-top:0; }
 @media (min-width: 960px) {
   .shell { display:grid; grid-template-columns:236px minmax(0,1fr); }
   .sidenav {
-    display:flex; flex-direction:column; gap:4px; position:sticky; top:0; height:100vh; padding:18px 14px;
+    display:flex; flex-direction:column; gap:4px; position:sticky; top:0; height:100vh; height:100dvh; padding:18px 14px;
     border-right:1px solid var(--rule); background:color-mix(in srgb, var(--surface) 55%, var(--bg));
   }
   .sidenav .brand { padding:4px 8px 18px; }
@@ -395,6 +398,10 @@ button.goal:first-child { border-top:0; }
   .sheet.open { transform:translate(-50%, -50%); opacity:1; }
   .grabber { display:none; }
   .toast { bottom:28px; }
+}
+/* 16px+ stops iPhone zooming in when a field is tapped */
+@media (max-width: 959.98px) {
+  input, select, textarea { font-size:16px; }
 }
 @media (max-width: 420px) {
   .stat .value { font-size:17px; }
@@ -1187,7 +1194,9 @@ function bindCharts(){
       tip.innerHTML = el.getAttribute("data-tip");
       tip.hidden = false;
       var r = el.getBoundingClientRect();
-      tip.style.left = (r.left + r.width/2 + window.scrollX) + "px";
+      // keep the tooltip 8px inside the screen edges (it is centred on left)
+      var half = tip.offsetWidth / 2, vw = document.documentElement.clientWidth;
+      tip.style.left = (Math.max(half + 8, Math.min(vw - half - 8, r.left + r.width/2)) + window.scrollX) + "px";
       tip.style.top = (r.top + window.scrollY + 8) + "px";
     };
     el.addEventListener("mouseenter", show);
