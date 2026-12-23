@@ -1,0 +1,9 @@
+# Test output and personal data: never commit (this repo is public)
+.playwright-mcp/
+*.csv
+*backup*.json
+.env*
+.dev.vars*
+*.xlsx
+*.xls
+*.pdf
